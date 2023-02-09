@@ -25,3 +25,13 @@ https://github.com/MattesGroeger/vim-bookmarks/compare/master...lth-go:vim-bookm
 https://github.com/MattesGroeger/vim-bookmarks/compare/master...qrsforever:vim-bookmarks:master
 
 https://github.com/MattesGroeger/vim-bookmarks/compare/master...romank0:vim-bookmarks:master
+
+https://github.com/MattesGroeger/vim-bookmarks/compare/master...simlei:vim-bookmarks:master
+
+https://github.com/MattesGroeger/vim-bookmarks/compare/master...tomasky:vim-bookmarks:master
+
+https://github.com/MattesGroeger/vim-bookmarks/compare/master...wsdjeg:vim-bookmarks:master
+
+https://github.com/MattesGroeger/vim-bookmarks/compare/master...youran0715:vim-bookmarks:master
+
+https://github.com/MattesGroeger/vim-bookmarks/compare/master...zeroleo12345:vim-bookmarks:master
