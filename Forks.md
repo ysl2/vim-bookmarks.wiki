@@ -4,8 +4,6 @@ https://github.com/MattesGroeger/vim-bookmarks/compare/master...ashwinraviananda
 
 https://github.com/MattesGroeger/vim-bookmarks/compare/master...azltx:vim-bookmarks:master
 
-https://github.com/MattesGroeger/vim-bookmarks/compare/master...davidLinxDb:vim-bookmarks:master
-
 https://github.com/MattesGroeger/vim-bookmarks/compare/master...dyng:vim-bookmarks:master
 
 https://github.com/MattesGroeger/vim-bookmarks/compare/master...farzadmf:vim-bookmarks:master
